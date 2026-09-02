@@ -19,10 +19,10 @@ import {
   Landmark,
   HeartHandshake,
   Shield,
-  Briefcase,
+  Layers,
 } from "lucide-react";
 
-import logo from "@/assets/images/udo-logo.png";
+import logo from "@/assets/images/logo-upa.png";
 
 interface ChildNavItem {
   label: string;
@@ -120,22 +120,16 @@ const navigationStructure: NavItem[] = [
         description: "Vocational training, trade grants, and sporting activities.",
         icon: BookOpen,
       },
-      {
-        label: "Business & Economic Hub",
-        href: "/development/business-hub",
-        description: "Local commerce, Nkwo Udo market development, and investments.",
-        icon: Briefcase,
-      },
     ],
   },
   {
     label: "Community",
     children: [
       {
-        label: "Heritage & 13 Kindreds",
-        href: "/community/heritage",
-        description: "History of Umunnorie, Umuofor, Uhuala and customary values.",
-        icon: Users,
+        label: "Age Grades (Ebiri)",
+        href: "/community/age-grades",
+        description: "Names, history and contributions of Udo's age grades, from Trinity to Ugoobueze.",
+        icon: Layers,
       },
       {
         label: "Diaspora Union",
@@ -336,7 +330,7 @@ const Header = () => {
               to="/membership/register"
               className="rounded-full bg-emerald-800 px-5 py-2.5 text-sm font-bold text-white transition-all duration-300 hover:bg-emerald-900 hover:shadow-lg active:scale-95"
             >
-              Register Citizen
+              Register as Citizen
             </Link>
           </div>
 
@@ -445,7 +439,7 @@ const Header = () => {
                 to="/membership/register"
                 className="flex items-center justify-center rounded-xl bg-emerald-800 py-3 font-bold text-white shadow-md hover:bg-emerald-900"
               >
-                Register Citizen ID
+                Register as Citizen ID
               </Link>
             </div>
           </div>
