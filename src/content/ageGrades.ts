@@ -20,6 +20,13 @@ export interface AgeGrade {
   notableMembers?: string[];
   projects?: string[];
   photos?: string[];
+  /**
+   * E.164 phone number (digits only, no plus) of this age grade's chairman —
+   * this is what the chairman authentication flow matches against. Left
+   * undefined until each age grade actually designates and publishes one;
+   * see ageGradeAuth.ts for how this is used.
+   */
+  chairmanWhatsapp?: string;
 }
 
 export const ageGradesMeta = {
