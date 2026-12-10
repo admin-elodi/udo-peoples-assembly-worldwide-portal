@@ -3,7 +3,7 @@
 // UPA chapter directory. Names, leader names/titles and phone numbers below
 // are sourced from udo.com.ng's Leadership page ("UPA Worldwide Leaders").
 // Numbers are converted to E.164 (for wa.me links) only where a phone number
-// was actually published there — chapters with no published number have
+// was actually published there - chapters with no published number have
 // whatsapp: undefined, and the registration form is expected to fall back to
 // UPA Worldwide Headquarters for those rather than invent a contact.
 
@@ -13,7 +13,7 @@ export interface Chapter {
   region: string;
   leaderName?: string;
   leaderTitle?: string;
-  /** E.164, digits only, no plus — ready for a wa.me/ link. Undefined if not yet published. */
+  /** E.164, digits only, no plus - ready for a wa.me/ link. Undefined if not yet published. */
   whatsapp?: string;
   displayPhone?: string;
 }
@@ -21,7 +21,7 @@ export interface Chapter {
 export const chapters: Chapter[] = [
   {
     id: "worldwide-hq",
-    name: "UPA Worldwide (Headquarters — Udo, Nigeria)",
+    name: "UPA Worldwide (Headquarters - Udo, Nigeria)",
     region: "Nigeria (HQ)",
     leaderName: "Chief Stanley Ezenwa Nwosu",
     leaderTitle: "President General (PG), UPA Worldwide",
@@ -65,7 +65,7 @@ export const chapters: Chapter[] = [
   },
 ];
 
-// Villages and kindreds, verbatim from the Constitution, Definitions D —
+// Villages and kindreds, verbatim from the Constitution, Definitions D -
 // used to let a registrant identify their village/kindred during sign-up.
 export const villages: { name: string; kindreds: string[] }[] = [
   { name: "Umunnorie", kindreds: ["Umuorah", "Umuokwa", "Umuodor", "Ugwunanlogho"] },

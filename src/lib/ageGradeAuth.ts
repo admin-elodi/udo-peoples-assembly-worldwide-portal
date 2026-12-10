@@ -1,15 +1,15 @@
 // src/lib/ageGradeAuth.ts
 //
 // ============================================================================
-// MOCK AUTHENTICATION — placeholder for a real backend integration
+// MOCK AUTHENTICATION - placeholder for a real backend integration
 // ============================================================================
 // This simulates WhatsApp-number-based chairman authentication entirely in
 // the browser, with no server. It exists so the review/approval UI can be
 // built and demonstrated end-to-end now, and swapped for a real backend
-// later without changing any page component — only the four functions below.
+// later without changing any page component - only the four functions below.
 //
 // WHAT A REAL IMPLEMENTATION NEEDS:
-//   1. A backend server (this cannot run from the browser alone — the WhatsApp
+//   1. A backend server (this cannot run from the browser alone - the WhatsApp
 //      Cloud API requires a permanent access token that must never be exposed
 //      client-side).
 //   2. A verified Meta WhatsApp Business Account + phone number.
@@ -28,7 +28,7 @@
 //   this project wants to take on, a "magic link" model is much cheaper to
 //   build and still WhatsApp-native: UPA Worldwide HQ manually sends each
 //   chairman a one-time, unguessable link (e.g. /age-grades/review?token=...)
-//   over WhatsApp themselves. No live API integration needed — just a
+//   over WhatsApp themselves. No live API integration needed - just a
 //   backend that can generate and validate long random tokens. Less
 //   self-service to set up, but far less infrastructure to build and pay for.
 
@@ -53,7 +53,7 @@ function findAgeGradeByPhone(phone: string) {
  * A real implementation sends a WhatsApp template message containing the
  * code to `phone` via the Cloud API and returns only { ok }. Because there is
  * no backend yet, this mock instead returns the code directly so the flow is
- * testable — clearly labeled as a dev-only shortcut, never something to ship.
+ * testable - clearly labeled as a dev-only shortcut, never something to ship.
  */
 export async function requestOtp(
   phone: string
@@ -71,7 +71,7 @@ export async function requestOtp(
   return {
     ok: true,
     message: `In production, a WhatsApp message with your code would be sent to ${phone} now.`,
-    devCode: code, // TODO: remove once real WhatsApp delivery exists — never expose the code like this in production
+    devCode: code, // TODO: remove once real WhatsApp delivery exists - never expose the code like this in production
   };
 }
 

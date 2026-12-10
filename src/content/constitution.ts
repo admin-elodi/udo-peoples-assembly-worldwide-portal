@@ -1,15 +1,15 @@
 // src/content/constitution.ts
 // VERBATIM transcription of the Constitution of Udo Autonomous Community (2007),
 // as supplied in Udo_Autonomous_Community_Constitution.pdf. Every line of body
-// text below is copied exactly from the source — no paraphrasing, no summarizing,
+// text below is copied exactly from the source - no paraphrasing, no summarizing,
 // no correction of the source's own typos or numbering gaps (e.g. it jumps from
 // 8.1.9 to 8.1.11, and from Article 10 straight to the adoption clause, in the
 // original document itself). The only liberty taken is inserting a paragraph
 // break between a clause heading and its body text where the source PDF's text
-// layer had them running together with no space (a PDF-extraction artifact) —
+// layer had them running together with no space (a PDF-extraction artifact) -
 // no words were added, removed, or changed to do this.
 //
-// The signed PDF remains the authoritative source for download/printing — see
+// The signed PDF remains the authoritative source for download/printing - see
 // /public/documents/udo-constitution-2007.pdf and PDF_DOWNLOAD_PATH below.
 
 export interface ConstitutionSection {

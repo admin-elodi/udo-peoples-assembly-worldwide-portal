@@ -1,1 +1,15 @@
 @import "tailwindcss";
+
+@theme {
+  --color-canvas: #f7f4ef;
+  --color-ink: #1a1a1a;
+  --color-ochre: #b8763e; /* Kept for other pages */
+  
+  /* New Premium Colors */
+  --color-oar-dark: #0f172a; /* Deep Navy/Black for header/footer */
+  --color-oar-blue: #1e293b; /* Slightly lighter navy for accents */
+  --color-card-bg: #f1f5f9; /* The light gray background behind cards */
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}

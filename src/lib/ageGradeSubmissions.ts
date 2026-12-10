@@ -1,7 +1,7 @@
 // src/lib/ageGradeSubmissions.ts
 //
 // ============================================================================
-// MOCK DATASTORE — placeholder for a real backend database
+// MOCK DATASTORE - placeholder for a real backend database
 // ============================================================================
 // Stands in for a real submissions table + moderation workflow, using
 // localStorage so the suggest → review → approve → publish loop can be
@@ -11,7 +11,7 @@
 //   POST   /api/age-grade-submissions/:id/approve (chairman-authenticated)
 //   POST   /api/age-grade-submissions/:id/reject  (chairman-authenticated)
 // plus a real table for the "published overrides" this mock keeps in
-// localStorage under PUBLISHED_KEY — in production that step would instead
+// localStorage under PUBLISHED_KEY - in production that step would instead
 // update the actual age grade record in the database directly.
 
 export type SubmissionField = "yearFormed" | "yearPresentedAtNkwoUdo" | "notableMember" | "project";
